@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Periodic Table</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Periodic Table of Elements</h1>
+        <div class="controls">
+            <input type="text" id="searchInput" placeholder="Search elements...">
+            <select id="categoryFilter">
+                <option value="all">All Categories</option>
+                <option value="alkali">Alkali Metals</option>
+                <option value="noble-gas">Noble Gases</option>
+                <option value="transition">Transition Metals</option>
+                <!-- Add more as needed -->
+            </select>
+        </div>
+    </header>
+
+    <main>
+        <!-- The Grid Container -->
+        <div class="periodic-table" role="grid">
+            
+            <!-- Element: Hydrogen (Row 1, Col 1) -->
+            <button class="element nonmetal" data-name="hydrogen" data-category="nonmetal" style="grid-column: 1; grid-row: 1;" aria-label="Hydrogen, Atomic Number 1, Nonmetal. Mass 1.008">
+                <span class="atomic-num">1</span>
+                <span class="symbol">H</span>
+                <span class="name">Hydrogen</span>
+                <span class="tooltip" aria-hidden="true">Mass: 1.008</span>
+            </button>
+
+            <!-- Element: Helium (Row 1, Col 18) -->
+            <button class="element noble-gas" data-name="helium" data-category="noble-gas" style="grid-column: 18; grid-row: 1;" aria-label="Helium, Atomic Number 2, Noble Gas. Mass 4.0026">
+                <span class="atomic-num">2</span>
+                <span class="symbol">He</span>
+                <span class="name">Helium</span>
+                <span class="tooltip" aria-hidden="true">Mass: 4.0026</span>
+            </button>
+
+            <!-- Element: Lithium (Row 2, Col 1) -->
+            <button class="element alkali" data-name="lithium" data-category="alkali" style="grid-column: 1; grid-row: 2;" aria-label="Lithium, Atomic Number 3, Alkali Metal. Mass 6.94">
+                <span class="atomic-num">3</span>
+                <span class="symbol">Li</span>
+                <span class="name">Lithium</span>
+                <span class="tooltip" aria-hidden="true">Mass: 6.94</span>
+            </button>
+
+            <!-- You will repeat this button structure for the remaining 115 elements! -->
+            
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
