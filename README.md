@@ -25,3 +25,5 @@ A fully responsive, interactive Periodic Table built from scratch using HTML, CS
 ## 👨‍💻 Author
 **Sanskar Wanjari**
 *  Computer Engineering, VJTI
+
+LIVE DEMO LINK: https://sanskarcoder29.github.io/interactive-periodic-table/
